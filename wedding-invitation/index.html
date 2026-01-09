@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Invitation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TAP SCREEN -->
+<div id="tapScreen">
+    <img src="couple.jpg" class="tap-image" alt="Couple">
+    <p>Tap to open invitation</p>
+
+    
+</div>
+
+<!-- INVITATION -->
+<div id="invitation" class="hidden">
+
+    
+
+    <!-- VIDEO -->
+    <section class="section rings-section">
+        <video id="ringsVideo" muted playsinline>
+            <source src="rings.mp4" type="video/mp4">
+        </video>
+    </section>
+
+    <!-- NAMES -->
+    <section class="section">
+        <h1>
+            Mr. Rediet Zemichael<br> 
+            &<br>
+            Mrs. Dibora Yimesgen <br><br>
+
+            ኣቶ. ረዲኤት ዘሚኬአል <br>
+            ምስ<br>
+            ወይዘሪት. ዲቦራ ይመስገን
+        </h1> <br><br>
+        <p class="quote">“God has made everything beautiful in its time.”</p>
+        <p class= "quote"> “ኣብ መዓልቲና ክትካፈሉ እንኳዕ ደሓን መጻእኩም” </p>
+    </section>
+
+    <!-- COUNTDOWN -->
+    <section class="section">
+        <h2 class="section-title">Countdown to Our Wedding</h2>
+
+        <div class="countdown-wrapper">
+            <div class="note" id="days">0<br><span>Days</span></div>
+            <div class="note" id="hours">0<br><span>Hours</span></div>
+            <div class="note" id="minutes">0<br><span>Minutes</span></div>
+        </div>
+    </section>
+
+    <!-- DETAILS -->
+    <section class="section">
+        <h2 class="section-title">Wedding Details</h2>
+        <p class="details">
+            Saturday 25th April 2026<br>
+            Outdoor ceremony begins at 5:00 PM
+        </p>
+    </section>
+
+    <!-- LOCATION WITH GOOGLE MAP -->
+    <section class="section location-section">
+        <h2 class="section-title">Location</h2>
+
+        <a 
+            href="https://www.google.com/maps/search/?api=1&query=Cypress+Ridge+Columbia"
+            target="_blank"
+            class="location-card"
+        >
+            📍 Cypress Ridge, Columbia<br>
+            <span class="map-hint">Tap to open in Google Maps</span>
+        </a>
+    </section>
+
+    <!-- EXTRA -->
+    <section class="section">
+        <p class="details">
+            Dinner and worshipping to follow!
+        </p>
+    </section>
+
+</div>
+
+<!-- HIDDEN AUDIO (MUSIC) -->
+<audio id="weddingMusic" src="weddingmusic.mp3" loop autoplay style="display:none"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
